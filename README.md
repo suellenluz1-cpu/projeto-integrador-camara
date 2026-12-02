@@ -19,10 +19,9 @@ API Câmara → Python → Pandas → PostgreSQL → IA → n8n
 
 ## Equipe
 
-- Nome 1
-- Nome 2
-- Nome 3
-- Nome 4
+- João Vitor
+- Karoline Angello
+- Suellen Luz
 
 ## Status
 
