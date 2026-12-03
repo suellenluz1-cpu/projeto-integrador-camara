@@ -26,13 +26,9 @@ API Câmara → Python → Pandas → PostgreSQL → IA → n8n
 ## Status
 
 ✅ Repositório criado
-
+✅ Extração
 ⬜ Extração
-
 ⬜ Transformação
-
 ⬜ Banco PostgreSQL
-
 ⬜ IA
-
 ⬜ Automação n8n
